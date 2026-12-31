@@ -2,17 +2,17 @@
 
 > Автообновляемый каталог бесплатных браузерных утилит и практичных шпаргалок [**DeskCheatSheet RU**](https://ru.deskcheatsheet.com/): Excel (ВПР, ПРОСМОТРХ, СУММЕСЛИМН), Google Таблицы, Windows 11, SQL и Regex, VS Code и Терминал, рабочие ИИ-промпты.
 
-**Сайт:** [https://ru.deskcheatsheet.com/](https://ru.deskcheatsheet.com/) · **15 онлайн-инструментов** · **50 шпаргалок** · **6 разделов** · **Без регистрации, работает прямо в браузере**
+**Сайт:** [https://ru.deskcheatsheet.com/](https://ru.deskcheatsheet.com/) · **15 онлайн-инструментов** · **52 шпаргалок** · **6 разделов** · **Без регистрации, работает прямо в браузере**
 
 ## Содержание
 
 - [Бесплатные онлайн-инструменты](#бесплатные-онлайн-инструменты)
 - [Шпаргалки по категориям](#шпаргалки-по-категориям)
   - [Формулы Excel (9)](#формулы-excel)
-  - [Google Таблицы (8)](#google-таблицы)
+  - [Google Таблицы (9)](#google-таблицы)
   - [Windows 11 (9)](#windows-11)
   - [SQL и Regex (8)](#sql-и-regex)
-  - [VS Code и Терминал (7)](#vs-code-и-терминал)
+  - [VS Code и Терминал (8)](#vs-code-и-терминал)
   - [ИИ-промпты (9)](#ии-промпты)
 - [RSS-ленты и навигация](#rss-ленты-и-навигация)
 
@@ -63,12 +63,13 @@ _Таблицы синтаксиса, примеры и разбор ошибо�
 _Практический справочник по QUERY, IMPORTRANGE, ARRAYFORMULA, регулярным выражениям RE2 и исправлению ошибок формул._ — [Открыть раздел «Google Таблицы»](https://ru.deskcheatsheet.com/google-sheets/)
 
 - [**ARRAYFORMULA в Google Таблицах: автозаполнение, ЕСЛИ и пустые строки**](https://ru.deskcheatsheet.com/articles/google-sheets-arrayformula-complete-cheat-sheet/) — Шпаргалка по ARRAYFORMULA в Google Таблицах: защита от пустых строк, ЕСЛИ и ВПР, логика И/ИЛИ (* и +) и обход ограничений через BYROW.
-- [**REGEXEXTRACT, REGEXMATCH и REGEXREPLACE в Google Таблицах**](https://ru.deskcheatsheet.com/articles/google-sheets-regexextract-regexmatch-regexreplace-guide/) — Шпаргалка по REGEXEXTRACT, REGEXMATCH и REGEXREPLACE в Google Таблицах: готовые шаблоны RE2, группы захвата и устранение ошибок #N/A.
 - [**Исправление IMPORTRANGE internal error, #REF! и зависшей загрузки**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-importrange-internal-error-ref/) — Исправление internal error, #REF! и зависшей загрузки IMPORTRANGE в Google Таблицах: лимит 10 млн ячеек, доступ и фильтры QUERY.
-- [**Ошибка #ERROR! Formula parse error в Google Таблицах: , и ;**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-formula-parse-error-semicolon/) — Исправьте ошибку #ERROR! Formula parse error в Google Таблицах из-за запятой и точки с запятой: локаль, массивы и безопасная замена.
-- [**Ошибка #REF! Array result was not expanded в Google Таблицах**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-arrayformula-not-expanding-ref/) — Как исправить ошибку #REF! Array result was not expanded в Google Таблицах: очистка мешающих ячеек, границы ARRAYFORMULA и ошибки FILTER.
+- [**Как исправить ошибки #N/A, #REF!, #VALUE! и #NAME? в Google Таблицах**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-na-ref-value-name-errors/) — Быстрая диагностика и исправление ошибок #N/A, #REF!, #VALUE! и #NAME? в Google Таблицах: готовые формулы с ЕСЛИОШИБКА, ПРОСМОТРХ и очисткой данных.
+- [**Ошибка #REF! в Google Таблицах: результат массива не был развернут**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-arrayformula-not-expanding-ref/) — Узнайте, как быстро исправить ошибку «Результат массива не был развернут» (#REF!) в Google Таблицах. Пошаговые примеры и методы очистки ячеек.
 - [**Ошибка QUERY parse error в Google Таблицах (Unable to parse query string)**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-query-parse-error-formula/) — Как быстро исправить ошибку Unable to parse query string в функции QUERY Google Таблиц: формат дат, кавычки и ссылки Col1/Col2.
+- [**Ошибка синтаксиса формулы #ERROR! в Google Таблицах: запятые против точек с запятой**](https://ru.deskcheatsheet.com/articles/google-sheets-fix-formula-parse-error-semicolon/) — Как исправить ошибку #ERROR! в Google Таблицах из-за разделителей. Шпаргалка по настройкам локали, работе с ВПР, СУММЕСЛИ и массивами.
 - [**Шпаргалка IMPORTRANGE в Google Таблицах: объединение вкладок и QUERY**](https://ru.deskcheatsheet.com/articles/google-sheets-importrange-cheat-sheet-permissions/) — Шпаргалка по IMPORTRANGE в Google Таблицах с QUERY и VSTACK: синтаксис, исправление ошибок доступа #REF! и объединение нескольких книг.
+- [**Шпаргалка по REGEXEXTRACT, REGEXMATCH и REGEXREPLACE в Google Таблицах**](https://ru.deskcheatsheet.com/articles/google-sheets-regexextract-regexmatch-regexreplace-guide/) — Шпаргалка по регулярным выражениям (RE2) в Google Таблицах: примеры REGEXEXTRACT, REGEXMATCH и REGEXREPLACE, группы захвата и решение ошибок #Н/Д (#N/A).
 - [**Шпаргалка по функции QUERY в Google Таблицах: SELECT, WHERE, GROUP BY**](https://ru.deskcheatsheet.com/articles/google-sheets-query-function-complete-cheat-sheet/) — Шпаргалка по функции QUERY в Google Таблицах: готовые примеры SELECT, WHERE, GROUP BY и ORDER BY для быстрого анализа данных.
 
 ### Windows 11
@@ -89,11 +90,11 @@ _Безопасные команды PowerShell и cmd для устранени
 
 _Готовые примеры JOIN, оконных функций, рекурсивных CTE, группировок, удаления дубликатов и регулярных выражений._ — [Открыть раздел «SQL и Regex»](https://ru.deskcheatsheet.com/sql-regex/)
 
-- [**Даты и время в SQL: шпаргалка DATE_TRUNC, INTERVAL, DATEDIFF**](https://ru.deskcheatsheet.com/articles/sql-date-time-functions-postgresql-mysql-tsql/) — Сравнение функций даты и времени в PostgreSQL, MySQL и SQL Server: готовые запросы с DATE_TRUNC, INTERVAL, DATEDIFF, EXTRACT и индексами.
-- [**Обработка NULL в SQL: COALESCE, NULLIF и IS DISTINCT FROM**](https://ru.deskcheatsheet.com/articles/sql-null-coalesce-nullif-three-valued-logic/) — Шпаргалка по работе с NULL в SQL: COALESCE, NULLIF, IS NULL и IS DISTINCT FROM. Разберитесь с трёхзначной логикой и частыми ошибками.
 - [**Оконные функции SQL: ROW_NUMBER, RANK, LAG и накопительные итоги**](https://ru.deskcheatsheet.com/articles/sql-window-functions-row-number-rank-lag-lead/) — Шпаргалка по оконным функциям SQL: OVER, PARTITION BY, ROW_NUMBER, DENSE_RANK, LAG и расчёт накопительных итогов с примерами.
 - [**Поиск и удаление дубликатов в SQL (PostgreSQL, MySQL и SQL Server)**](https://ru.deskcheatsheet.com/articles/sql-remove-find-duplicate-rows-cheat-sheet/) — Как найти и безопасно удалить дубликаты строк в PostgreSQL, MySQL и SQL Server с помощью ROW_NUMBER, PARTITION BY, ctid и JOIN.
-- [**Шпаргалка по SQL CASE WHEN: группировка, pivot и защита NULL**](https://ru.deskcheatsheet.com/articles/sql-case-when-pivot-conditional-logic-guide/) — Готовая шпаргалка по SQL CASE WHEN: разбиение на корзины, сводные столбцы через SUM(CASE WHEN), защита от NULL и советы для PostgreSQL.
+- [**Работа с датами в SQL: шпаргалка по PostgreSQL, MySQL и SQL Server**](https://ru.deskcheatsheet.com/articles/sql-date-time-functions-postgresql-mysql-tsql/) — Синтаксис дат и времени в PostgreSQL, MySQL и SQL Server. Шпаргалка с примерами: DATE_TRUNC, INTERVAL, DATEDIFF для быстрых запросов и отчетности.
+- [**Шпаргалка по NULL в SQL: COALESCE, NULLIF и IS DISTINCT FROM с примерами**](https://ru.deskcheatsheet.com/articles/sql-null-coalesce-nullif-three-valued-logic/) — Шпаргалка по работе с NULL в SQL: COALESCE, NULLIF, IS NULL и IS DISTINCT FROM. Готовые примеры запросов для фильтрации и сравнения пропусков.
+- [**Шпаргалка по SQL CASE WHEN: группировка, сводные таблицы и NULL**](https://ru.deskcheatsheet.com/articles/sql-case-when-pivot-conditional-logic-guide/) — Практическая шпаргалка по SQL CASE WHEN: примеры группировки, создания сводных колонок и безопасной обработки NULL-значений для PostgreSQL и SQL.
 - [**Шпаргалка по SQL CTE и WITH RECURSIVE: подзапросы и деревья**](https://ru.deskcheatsheet.com/articles/sql-cte-with-recursive-queries-cheat-sheet/) — Освойте SQL CTE и рекурсивные запросы WITH RECURSIVE по готовой шпаргалке: чистые подзапросы, обход деревьев и разбор ошибок.
 - [**Шпаргалка по SQL GROUP BY, HAVING, ROLLUP и условной агрегации**](https://ru.deskcheatsheet.com/articles/sql-group-by-having-rollup-cheat-sheet/) — Шпаргалка по агрегации в SQL: GROUP BY, фильтрация HAVING, промежуточные итоги ROLLUP и условные метрики через CASE WHEN.
 - [**Шпаргалка по SQL JOIN: примеры INNER, LEFT, RIGHT, FULL и Anti-Join**](https://ru.deskcheatsheet.com/articles/sql-joins-complete-cheat-sheet-examples/) — Готовая шпаргалка по SQL JOIN: примеры INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, анти-соединений и разбор типовых ошибок.
@@ -103,10 +104,11 @@ _Готовые примеры JOIN, оконных функций, рекурс
 _Горячие клавиши VS Code, мультикурсор, встроенный терминал, ежедневные команды Git и однострочники Bash._ — [Открыть раздел «VS Code и Терминал»](https://ru.deskcheatsheet.com/dev-tools/)
 
 - [**Горячие клавиши VS Code: Windows, Linux и macOS (шпаргалка)**](https://ru.deskcheatsheet.com/articles/vs-code-keyboard-shortcuts-cheat-sheet-windows-mac/) — Полная шпаргалка по горячим клавишам VS Code для Windows, Linux и macOS: навигация, правка строк, мультикурсор и примеры keybindings.json.
-- [**Команды Linux Bash и безопасные однострочники: шпаргалка**](https://ru.deskcheatsheet.com/articles/bash-essential-commands-one-liners-cheat-sheet/) — Освойте базовые команды Linux Bash и безопасные однострочники: find, grep, du, xargs и строгий режим set -euo pipefail без потери данных.
-- [**Конфликты Git merge и rebase: пошаговая шпаргалка для CLI**](https://ru.deskcheatsheet.com/articles/git-merge-conflicts-resolution-cheat-sheet/) — Быстро разрешайте конфликты Git merge и rebase из терминала: таблица команд, ours и theirs, git merge --abort, rebase --continue и ошибки.
+- [**Как решить конфликты Git при merge и rebase: пошаговая шпаргалка**](https://ru.deskcheatsheet.com/articles/git-merge-conflicts-resolution-cheat-sheet/) — Быстрое решение конфликтов Git при merge и rebase через терминал. Шпаргалка команд: ours vs theirs, отмена merge --abort, продолжение rebase и разбор ошибок.
 - [**Мультикурсор и блочное выделение в VS Code (правка 100 строк)**](https://ru.deskcheatsheet.com/articles/vs-code-multi-cursor-column-selection-guide/) — Освойте мультикурсор, блочное выделение столбцов и горячие клавиши VS Code, чтобы редактировать 100 строк одновременно и писать код быстрее.
 - [**Отмена коммита в Git: soft reset, hard reset, revert и reflog**](https://ru.deskcheatsheet.com/articles/git-undo-commit-reset-revert-reflog-guide/) — Как безопасно отменить коммит в Git через git reset --soft, git reset --hard, git revert, git restore --staged и восстановить данные по git reflog.
+- [**Шпаргалка по Linux Bash: основные команды и безопасные однострочники**](https://ru.deskcheatsheet.com/articles/bash-essential-commands-one-liners-cheat-sheet/) — Шпаргалка по основным командам Linux Bash: find, grep, du, xargs и set -euo pipefail. Готовые примеры безопасных однострочников и разбор частых ошибок.
+- [**Шпаргалка по PowerShell для Windows 11: основные команды и примеры**](https://ru.deskcheatsheet.com/articles/powershell-essential-commands-cheat-sheet-windows-11/) — Шпаргалка по основным командам PowerShell для Windows 11: управление файлами, процессами и сетью. Готовые примеры команд с безопасным флагом -WhatIf.
 - [**Шпаргалка по ежедневным командам Git: branch, stash, rebase и log**](https://ru.deskcheatsheet.com/articles/git-commands-cheat-sheet-everyday-workflow/) — Освойте ежедневную работу с Git по краткой шпаргалке: ветки, stash, интерактивный rebase, фильтрация log и перенос коммитов через cherry-pick.
 - [**Шпаргалка по терминалу, Git и отладке в VS Code**](https://ru.deskcheatsheet.com/articles/vs-code-integrated-terminal-debugging-shortcuts/) — Шпаргалка по VS Code: горячие клавиши встроенного терминала, разделение панелей, быстрый Git и настройка отладки через файл launch.json.
 
@@ -141,5 +143,5 @@ _Структурированные рабочие шаблоны промпто
 
 ---
 
-_Обновлено автоматически: 2026-12-30 (UTC) · Источник: [DeskCheatSheet RU](https://ru.deskcheatsheet.com/) · [RSS-лента](https://ru.deskcheatsheet.com/rss.xml)._
-<!-- ru-cheatsheets-hash:dc19cc69bf28414a -->
+_Обновлено автоматически: 2026-12-31 (UTC) · Источник: [DeskCheatSheet RU](https://ru.deskcheatsheet.com/) · [RSS-лента](https://ru.deskcheatsheet.com/rss.xml)._
+<!-- ru-cheatsheets-hash:006056c88b985865 -->
