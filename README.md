@@ -2,7 +2,7 @@
 
 > Автообновляемый каталог бесплатных браузерных утилит и практичных шпаргалок [**DeskCheatSheet RU**](https://ru.deskcheatsheet.com/): Excel (ВПР, ПРОСМОТРХ, СУММЕСЛИМН), Google Таблицы, Windows 11, SQL и Regex, VS Code и Терминал, рабочие ИИ-промпты.
 
-**Сайт:** [https://ru.deskcheatsheet.com/](https://ru.deskcheatsheet.com/) · **15 онлайн-инструментов** · **52 шпаргалок** · **6 разделов** · **Без регистрации, работает прямо в браузере**
+**Сайт:** [https://ru.deskcheatsheet.com/](https://ru.deskcheatsheet.com/) · **15 онлайн-инструментов** · **53 шпаргалок** · **6 разделов** · **Без регистрации, работает прямо в браузере**
 
 ## Содержание
 
@@ -11,7 +11,7 @@
   - [Формулы Excel (9)](#формулы-excel)
   - [Google Таблицы (9)](#google-таблицы)
   - [Windows 11 (9)](#windows-11)
-  - [SQL и Regex (8)](#sql-и-regex)
+  - [SQL и Regex (9)](#sql-и-regex)
   - [VS Code и Терминал (8)](#vs-code-и-терминал)
   - [ИИ-промпты (9)](#ии-промпты)
 - [RSS-ленты и навигация](#rss-ленты-и-навигация)
@@ -90,6 +90,7 @@ _Безопасные команды PowerShell и cmd для устранени
 
 _Готовые примеры JOIN, оконных функций, рекурсивных CTE, группировок, удаления дубликатов и регулярных выражений._ — [Открыть раздел «SQL и Regex»](https://ru.deskcheatsheet.com/sql-regex/)
 
+- [**SQL функции для работы с текстом: полное руководство и примеры (PostgreSQL)**](https://ru.deskcheatsheet.com/articles/sql-string-functions-split-trim-substring-regex/) — Полезная шпаргалка по строковым функциям SQL (CONCAT, SUBSTRING, SPLIT_PART, TRIM, REGEXP_REPLACE) в PostgreSQL с примерами для очистки данных.
 - [**Оконные функции SQL: ROW_NUMBER, RANK, LAG и накопительные итоги**](https://ru.deskcheatsheet.com/articles/sql-window-functions-row-number-rank-lag-lead/) — Шпаргалка по оконным функциям SQL: OVER, PARTITION BY, ROW_NUMBER, DENSE_RANK, LAG и расчёт накопительных итогов с примерами.
 - [**Поиск и удаление дубликатов в SQL (PostgreSQL, MySQL и SQL Server)**](https://ru.deskcheatsheet.com/articles/sql-remove-find-duplicate-rows-cheat-sheet/) — Как найти и безопасно удалить дубликаты строк в PostgreSQL, MySQL и SQL Server с помощью ROW_NUMBER, PARTITION BY, ctid и JOIN.
 - [**Работа с датами в SQL: шпаргалка по PostgreSQL, MySQL и SQL Server**](https://ru.deskcheatsheet.com/articles/sql-date-time-functions-postgresql-mysql-tsql/) — Синтаксис дат и времени в PostgreSQL, MySQL и SQL Server. Шпаргалка с примерами: DATE_TRUNC, INTERVAL, DATEDIFF для быстрых запросов и отчетности.
@@ -143,5 +144,5 @@ _Структурированные рабочие шаблоны промпто
 
 ---
 
-_Обновлено автоматически: 2026-12-31 (UTC) · Источник: [DeskCheatSheet RU](https://ru.deskcheatsheet.com/) · [RSS-лента](https://ru.deskcheatsheet.com/rss.xml)._
-<!-- ru-cheatsheets-hash:006056c88b985865 -->
+_Обновлено автоматически: 2027-01-01 (UTC) · Источник: [DeskCheatSheet RU](https://ru.deskcheatsheet.com/) · [RSS-лента](https://ru.deskcheatsheet.com/rss.xml)._
+<!-- ru-cheatsheets-hash:64a90d319e9a3cc5 -->
